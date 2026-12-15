@@ -1,15 +1,21 @@
 {
-  "version": "1.10.0",
+  "version": "1.11.0",
   "program": {
-    "version": "1.10.0",
+    "version": "1.11.0",
     "url": "https://raw.githubusercontent.com/liubai0905-prog/xiaoyu-memory/main/game.enc.json",
-    "sha256": "28f0c2c82a3b8a55b605294bbc1bfac11efcf570d8a80a66d56aaffbdca53206"
+    "sha256": "61867e2218c6d8a285631b9e677389bdf51232c10a5a8cec0f1b7b44b5374943"
   },
   "memory": {
     "version": "2026-12-15.3",
     "url": "https://raw.githubusercontent.com/liubai0905-prog/xiaoyu-memory/main/memory.enc.json",
     "sha256": "91e54c75310a35ff12c51f09ecad1cd2a9a433411a06f382a16e8b3e452fa3d0"
   },
-  "notes": "《重新选一遍》热更新清单：game.enc.json为同密码PBKDF2-SHA256+AES-256-GCM加密、内含gzip压缩游戏HTML；与内嵌v1.10.0同版时不会重复安装，未来新版提高program.version后在游戏菜单下载并安装。存档保留，失败回退内嵌版。",
-  "notices": []
+  "notes": "《重新选一遍》v1.11.0修复版：电脑界面缩小适配、Muse只小鱼儿贴图头像、关机按钮、贪吃蛇地图缩小可玩、桌面软件全显示、反馈不跳错误页。game.enc.json为同密码PBKDF2-SHA256+AES-256-GCM加密、内含gzip游戏HTML。菜单→游戏更新填网址和同一密码检查安装，存档保留，失败回退。",
+  "notices": [
+    {
+      "id": "game-1.11.0",
+      "title": "游戏更新好了",
+      "body": "v1.11.0修复版可热更新"
+    }
+  ]
 }
