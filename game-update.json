@@ -1,21 +1,21 @@
 {
-  "version": "1.24.0",
+  "version": "1.27.0",
   "program": {
-    "version": "1.24.0",
+    "version": "1.27.0",
     "url": "https://raw.githubusercontent.com/liubai0905-prog/xiaoyu-memory/main/game.enc.json",
-    "sha256": "0ae73845d0056d153365dcc5b1212bbd58d74c28be4525f624f9e9f43d4f909c"
+    "sha256": "e21a4c3e79715a65279eb4faf22fb62c01c9c385cde0bedc2c82b057910b39c2"
   },
   "memory": {
     "version": "2026-12-16.2",
     "url": "https://raw.githubusercontent.com/liubai0905-prog/xiaoyu-memory/main/memory.enc.json",
     "sha256": "9be91422d43c7b6cb11717ec0943b3e854fcf4459225be151dea0c21f8d21290"
   },
-  "notes": "程序更新到1.24.0（2026-12-16晚：整个港城扩建/道路模块/卡顿发热优化/第一人称修复/王梓博上网姿势/拍球小孩/房屋内饰分户型）；记忆2026-12-16.2不变。",
+  "notes": "程序更新到1.27.0（2026-12-17：Low Poly City Kit+Kenney Road Block Kit真实城市模型全导入，85种162处分块合并；陈汉升新手模型不变）；记忆2026-12-16.2不变。",
   "notices": [
     {
-      "id": "game-1.24.0",
+      "id": "game-1.27.0",
       "title": "游戏更新好了",
-      "body": "v1.24.0可更新：整个港城扩建好了"
+      "body": "v1.27.0可更新：城市模型全导入了"
     }
   ]
 }
