@@ -1,21 +1,21 @@
 {
-  "version": "1.17.0",
+  "version": "1.18.0",
   "program": {
-    "version": "1.17.0",
+    "version": "1.18.0",
     "url": "https://raw.githubusercontent.com/liubai0905-prog/xiaoyu-memory/main/game.enc.json",
-    "sha256": "0421777b4391769c38364ef2a91c5749c1549e2af1c4f95f024ec31199819da4"
+    "sha256": "c2080065a334ceb538f9708c6b95811f45f346c2be45ef042de02955a79cae95"
   },
   "memory": {
     "version": "2026-12-16.1",
     "url": "https://raw.githubusercontent.com/liubai0905-prog/xiaoyu-memory/main/memory.enc.json",
     "sha256": "21662bcb541468d3a6e3fe4ddb6287c3a48478bbcdd1c01ca542901e5e170dca"
   },
-  "notes": "《重新选一遍》v1.17.0阶段1：热更新/记忆改IndexedDB大仓库，更新再大不用重装（需先覆盖安装一次本版APK），记忆备份校验失败回退，存档保留。game.enc.json同密码加密gzip HTML。菜单→游戏更新填网址和密码。",
+  "notes": "《重新选一遍》v1.18.0阶段2性能：调试面板FPS/绘制量、锁60帧可切30、像素比上限、关实时阴影、重复物体合并实例化。game.enc.json同密码加密gzip HTML，记忆2026-12-16.1不变。菜单→游戏更新填网址和密码，存档保留。",
   "notices": [
     {
-      "id": "game-1.17.0",
+      "id": "game-1.18.0",
       "title": "游戏更新好了",
-      "body": "v1.17.0阶段1可更新"
+      "body": "v1.18.0阶段2性能可更新"
     }
   ]
 }
