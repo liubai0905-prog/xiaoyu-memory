@@ -1,21 +1,21 @@
 {
-  "version": "1.19.0",
+  "version": "1.22.0",
   "program": {
-    "version": "1.19.0",
+    "version": "1.22.0",
     "url": "https://raw.githubusercontent.com/liubai0905-prog/xiaoyu-memory/main/game.enc.json",
-    "sha256": "a0762aa35ac45f27c02f1127c18e4507e34d0b5da74632613b6706a077ce9748"
+    "sha256": "c10433c77d6c4b70bbe8d0cb583502cce91c3a54284d5479aa649abbc47becd1"
   },
   "memory": {
     "version": "2026-12-16.1",
     "url": "https://raw.githubusercontent.com/liubai0905-prog/xiaoyu-memory/main/memory.enc.json",
     "sha256": "21662bcb541468d3a6e3fe4ddb6287c3a48478bbcdd1c01ca542901e5e170dca"
   },
-  "notes": "《重新选一遍》v1.19.0：方向键放大，人物姿势/手持物品/车辆行驶/地图与性能问题修复。game.enc.json同密码加密gzip HTML，记忆2026-12-16.1不变。菜单→游戏更新填网址和密码，存档保留。",
+  "notes": "《重新选一遍》v1.22.0：CC0真VRM模型Sendagaya Shino接入（萧容鱼候选+女性NPC变体，模型内嵌）、环境画风等更新。game.enc.json同密码加密gzip HTML（热更新贴图重压缩，APK原画质），记忆2026-12-16.1不变。",
   "notices": [
     {
-      "id": "game-1.19.0",
+      "id": "game-1.22.0",
       "title": "游戏更新好了",
-      "body": "v1.19.0可更新"
+      "body": "v1.22.0可更新"
     }
   ]
 }
