@@ -6,11 +6,11 @@
     "sha256": "c10433c77d6c4b70bbe8d0cb583502cce91c3a54284d5479aa649abbc47becd1"
   },
   "memory": {
-    "version": "2026-12-16.1",
+    "version": "2026-12-16.2",
     "url": "https://raw.githubusercontent.com/liubai0905-prog/xiaoyu-memory/main/memory.enc.json",
-    "sha256": "21662bcb541468d3a6e3fe4ddb6287c3a48478bbcdd1c01ca542901e5e170dca"
+    "sha256": "ce672b43a038b0d807f06976a9627158bed3ba9c8f2b16482b552b4739fc9cf4"
   },
-  "notes": "《重新选一遍》v1.22.0：CC0真VRM模型Sendagaya Shino接入（萧容鱼候选+女性NPC变体，模型内嵌）、环境画风等更新。game.enc.json同密码加密gzip HTML（热更新贴图重压缩，APK原画质），记忆2026-12-16.1不变。",
+  "notes": "记忆更新到2026-12-16.2（2026-12-16晚：桌宠17动作/抖音陪看/网页守护/清缓存/杀毒开机守护/白名单等），程序1.22.0不变。",
   "notices": [
     {
       "id": "game-1.22.0",
