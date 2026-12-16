@@ -6,9 +6,9 @@
     "sha256": "a15e5bdffc95dd5a8f1f61bfc4ec44103accb019c03d495858dd7b9968713fad"
   },
   "memory": {
-    "version": "2026-12-15.3",
+    "version": "2026-12-16.1",
     "url": "https://raw.githubusercontent.com/liubai0905-prog/xiaoyu-memory/main/memory.enc.json",
-    "sha256": "91e54c75310a35ff12c51f09ecad1cd2a9a433411a06f382a16e8b3e452fa3d0"
+    "sha256": "21662bcb541468d3a6e3fe4ddb6287c3a48478bbcdd1c01ca542901e5e170dca"
   },
   "notes": "《重新选一遍》v1.14.0：人物按小陈给的7张三视图做（正面贴图贴3D模型、头像裁大头特写，罗璇用米色西装绿眼图），GLTF/VRM接入准备。game.enc.json为同密码PBKDF2-SHA256+AES-256-GCM加密、内含gzip游戏HTML。菜单→游戏更新填网址和同一密码检查安装，存档保留，失败回退。",
   "notices": [
