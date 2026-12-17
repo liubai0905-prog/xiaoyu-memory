@@ -1,21 +1,21 @@
 {
-  "version": "1.28.0",
+  "version": "1.29.0",
   "program": {
-    "version": "1.28.0",
+    "version": "1.29.0",
     "url": "https://raw.githubusercontent.com/liubai0905-prog/xiaoyu-memory/main/game.enc.json",
-    "sha256": "966c0232b153d92c24a79f1f64a5052c3c481dcf108a8bc109363f38f3f3d0c9"
+    "sha256": "09dca506b32a51d87f740f5937e1a5091550aec191d490ad9e23e3d5468d16c7"
   },
   "memory": {
     "version": "2026-12-16.2",
     "url": "https://raw.githubusercontent.com/liubai0905-prog/xiaoyu-memory/main/memory.enc.json",
     "sha256": "9be91422d43c7b6cb11717ec0943b3e854fcf4459225be151dea0c21f8d21290"
   },
-  "notes": "程序更新到1.28.0（2026-12-17：真机反馈修复；陈汉升混元模型外置按需下载不变）；记忆2026-12-16.2不变。",
+  "notes": "程序更新到1.29.0（2026-12-17：自玩自修第一轮，第一人称/标题HUD/低帧移动/菜单/小地图标签）；记忆2026-12-16.2不变。",
   "notices": [
     {
-      "id": "game-1.28.0",
+      "id": "game-1.29.0",
       "title": "游戏更新好了",
-      "body": "v1.28.0可更新：真机反馈修复了"
+      "body": "v1.29.0可更新：自玩自修第一轮"
     }
   ]
 }
