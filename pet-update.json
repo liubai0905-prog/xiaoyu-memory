@@ -1,8 +1,8 @@
 {
- "versionCode": 137,
- "versionName": "6.0.0",
+ "versionCode": 138,
+ "versionName": "6.1.0",
  "size": 65546019,
- "sha256": "506760855b4c50ec984af507fb1e181df7624dbfe2c30503d35bf1faf7699298",
- "apkUrl": "https://muse.ai/files/1347905921748381/1724451762589566/ssa1su1gu3xi0ahmwyfdjirk/_______.apk",
- "notes": "v6.0.0:一键热更新上线(免密钥,基础设置里点);摇一摇校准宽范围+节拍引导;广告智能跳过。覆盖安装保数据。"
+ "sha256": "9822970a2feb7d6fd36e7702fdd16205c5a1e9dcd1198fb44f495d243a5b1534",
+ "apkUrl": "https://muse.ai/files/1347905921748381/1817113696232848/jme608629fzs4awimudp4imj/_______.apk",
+ "notes": "v6.1.0:摇一摇修复-手腕斜摇(下半截不动上半截发力)也能校准和触发,校准与实际同一套判定,正常人默认标准免校准可用(像抖音摇一摇手腕甩2下),移除健身运动权限。覆盖安装保数据,绝不卸载。"
 }
