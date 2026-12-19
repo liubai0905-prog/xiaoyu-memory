@@ -1,8 +1,8 @@
 {
- "versionCode": 142,
- "versionName": "6.05",
+ "versionCode": 143,
+ "versionName": "6.06",
  "size": 65636199,
- "sha256": "c0ddba92a82ea933a055a408f3dace3f59483e6843fb5fb6710595830804afb2",
- "apkUrl": "https://muse.ai/files/1347905921748381/1173212651786321/wu3xt343vlp9mymam6a7mpom/_______.apk",
- "notes": "v6.05:豆包9文件审计双检实施-传感器退出注销防泄漏,唤醒词麦克风前台服务,ADB单优先级执行器+execShell10秒硬超时,跑步防误触双门,灵敏度三档,中转空口令自动生成且空口令拒绝,禅定测试忙锁,校准引导图新版,豆包输入法语音白名单不误杀。覆盖安装保数据,绝不卸载。"
+ "sha256": "4cba934cadfd9153a33460a52e64492c9d7059200dd84cb713e22cf76b212da2",
+ "apkUrl": "https://muse.ai/files/1347905921748381/2276860426561725/isb4j79koqdv3oibl7a4d6uz/_______.apk",
+ "notes": "v6.06:无障碍摇一摇转交escapeShake如实标注摇一摇,不再冒充通知栏救援按钮;音量键救援同样如实标注;桌宠活着时统一先弹救援层再回桌面。覆盖安装保数据,绝不卸载。"
 }
