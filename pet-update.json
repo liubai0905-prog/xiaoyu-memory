@@ -1,7 +1,7 @@
 {
- "apkUrl": "https://muse.ai/files/1347905921748381/1887861308884680/yc5mmn1j7d8dvq5fhfhg7zkv/_______.apk",
+ "apkUrl": "https://muse.ai/files/1347905921748381/2586342088555949/2jabt2dkt8iv6c53l0nox4mp/_______.apk",
  "notes": "v6.15趣味功能新增导入图片转像素:本地选图转像素,默认96格精细档保留64色,可选比例/网格/颜色/透明白底/CIE76或加权RGB,预览放大,保存相册和图纸JSON;速度与思考停顿先保存设置,本版不自动点击游戏。覆盖安装保数据,绝不卸载。",
- "sha256": "9c9e69e28d9c4f85e008f2d5a158a447128dcf88a9a5b7110cb38a65f35314a7",
+ "sha256": "32338cf28f7753307be4266b8947fe232c605f4c60628d3db6c8fd14d983c6ac",
  "size": 65673063,
  "versionCode": 152,
  "versionName": "6.15"
