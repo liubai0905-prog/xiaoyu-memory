@@ -1,1 +1,8 @@
-{"apkUrl": "https://muse.ai/files/1347905921748381/4547863402135309/6uoa3lpl7al0w08gxnmc7x52/_______.apk", "notes": "v6.10(Claude摇一摇):陀螺主轴有符号划4划触发(未校准6划/3.0rad/s),加速度倾斜不再单独触发只作R/竖直/步态辅助;步态自相关+颠簸记忆场景加划不抬幅度;校准先采5秒底噪,P_lo x0.6+个人底噪下限+主轴PCA;拒绝日志+传感器CSV录制;无障碍覆盖层实验。覆盖安装保数据,绝不卸载。", "sha256": "a589ff613f6eea663d170694c3e1ac78b566b6897d225407df6f495862ab475f", "size": 65652583, "versionCode": 147, "versionName": "6.10"}
+{
+ "apkUrl": "https://muse.ai/files/1347905921748381/4547479658730947/rprigml6e2pbegme8n14aq9h/_______.apk",
+ "notes": "v6.11救援链:真机已证超禅中无障碍覆盖层活/心跳每秒/无线调试保住。摇一摇/连按音量键统一走无障碍救援链:HOME三冲每冲记返回值+500ms查前台,没离开走ADB(input HOME/am start桌面/解固定),强停只最后且只force-stop绝不禁用系统包;救援链日志测试页可看。修Stream closed空输出误报强停失败、ADB自检引号误拒。覆盖安装保数据,绝不卸载。",
+ "sha256": "259d8f22e212275f16ea208afde327e23b0b8ed18f525809dc6d3b755c497a14",
+ "size": 65656679,
+ "versionCode": 148,
+ "versionName": "6.11"
+}
