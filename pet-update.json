@@ -1,8 +1,8 @@
 {
- "apkUrl": "https://muse.ai/files/1347905921748381/4547479658730947/rprigml6e2pbegme8n14aq9h/_______.apk",
- "notes": "v6.11救援链:真机已证超禅中无障碍覆盖层活/心跳每秒/无线调试保住。摇一摇/连按音量键统一走无障碍救援链:HOME三冲每冲记返回值+500ms查前台,没离开走ADB(input HOME/am start桌面/解固定),强停只最后且只force-stop绝不禁用系统包;救援链日志测试页可看。修Stream closed空输出误报强停失败、ADB自检引号误拒。覆盖安装保数据,绝不卸载。",
- "sha256": "259d8f22e212275f16ea208afde327e23b0b8ed18f525809dc6d3b755c497a14",
+ "apkUrl": "https://muse.ai/files/1347905921748381/1201028179280299/eof6xuwv9xlaauqcy092vb6c/_______.apk",
+ "notes": "v6.12修保活体检假绿:无线调试没开却显示开着。改真读Settings.Global adb_wifi_enabled三态(1开/0关/读不到不算开着)+ADB连接状态,只有开着且连上才打勾;心跳/救援链/ADB自检同改。覆盖安装保数据,绝不卸载。",
+ "sha256": "60537be37d6f123ccdd00ecf5786f589b758b37175ca6955c6c35a7c1eb85934",
  "size": 65656679,
- "versionCode": 148,
- "versionName": "6.11"
+ "versionCode": 149,
+ "versionName": "6.12"
 }
