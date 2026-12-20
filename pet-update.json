@@ -1,8 +1,8 @@
 {
- "apkUrl": "https://muse.ai/files/1347905921748381/1554038043211714/c0he6yatvdyw6hlqjxxeueo3/_______.apk",
- "notes": "v6.13修音量键救援:XML补canRequestFilterKeyEvents=true,运行时重申FLAG_REQUEST_FILTER_KEY_EVENTS,连按5次音量键触发无障碍救援链;日志不放界面。覆盖安装保数据,绝不卸载。",
- "sha256": "19b1fddedd317c7be9bbab85712b628023272812abf7c17c4d1ec1724667e1e2",
+ "apkUrl": "https://muse.ai/files/1347905921748381/1802754520789682/m5sc598t95jt7kcdvme0sjub/_______.apk",
+ "notes": "v6.14桌宠会走路了:沿屏幕左/下/右边缘慢慢走,停留/转身,整图平移摇摆;基础设置和长按菜单可开关,默认开,点她停15秒。覆盖安装保数据,绝不卸载。",
+ "sha256": "0c345658819f5b8da285e986545054d54c1cfa3bf24c514a9dbd1a6d995e813e",
  "size": 65656679,
- "versionCode": 150,
- "versionName": "6.13"
+ "versionCode": 151,
+ "versionName": "6.14"
 }
