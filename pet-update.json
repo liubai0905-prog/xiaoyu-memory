@@ -1,8 +1,8 @@
 {
- "apkUrl": "https://muse.ai/files/1347905921748381/1201028179280299/eof6xuwv9xlaauqcy092vb6c/_______.apk",
- "notes": "v6.12修保活体检假绿:无线调试没开却显示开着。改真读Settings.Global adb_wifi_enabled三态(1开/0关/读不到不算开着)+ADB连接状态,只有开着且连上才打勾;心跳/救援链/ADB自检同改。覆盖安装保数据,绝不卸载。",
- "sha256": "60537be37d6f123ccdd00ecf5786f589b758b37175ca6955c6c35a7c1eb85934",
+ "apkUrl": "https://muse.ai/files/1347905921748381/1554038043211714/c0he6yatvdyw6hlqjxxeueo3/_______.apk",
+ "notes": "v6.13修音量键救援:XML补canRequestFilterKeyEvents=true,运行时重申FLAG_REQUEST_FILTER_KEY_EVENTS,连按5次音量键触发无障碍救援链;日志不放界面。覆盖安装保数据,绝不卸载。",
+ "sha256": "19b1fddedd317c7be9bbab85712b628023272812abf7c17c4d1ec1724667e1e2",
  "size": 65656679,
- "versionCode": 149,
- "versionName": "6.12"
+ "versionCode": 150,
+ "versionName": "6.13"
 }
